@@ -18,7 +18,7 @@ matemático mínimo y entrega un proyecto de Python/NumPy que reproduce las figu
 | 2 | [`cap02_triped_minero_TM3`](cap02_triped_minero_TM3) | Trípode minero TM-3 con anclajes (paquete `rt3`) | 21 |
 | 3 | [`cap03_trepador_RT4`](cap03_trepador_RT4) | Trepador de cuatro extremidades RT-4 (paquete `rt4`) | 11 |
 | 4 | [`cap04_inchworm_IW7`](cap04_inchworm_IW7) | Ensamblador inchworm IW-7 (paquete `iw7`) | 24 |
-| 5 | _pendiente_ | Control de enjambres (consenso, cobertura de Lloyd, subastas, transporte cooperativo) | — |
+| 5 | [`cap05_control_enjambres`](cap05_control_enjambres) | Control de enjambres (consenso, cobertura de Lloyd, subastas, transporte cooperativo; paquete `swarm`) | 14 |
 | 6 | [`cap06_asignacion_dinamica_enjambre`](cap06_asignacion_dinamica_enjambre) | Asignación dinámica de tareas ante fallos (paquete `swarm`) | 19 |
 | 7 | [`cap07_odometria_visual`](cap07_odometria_visual) | Odometría visual y estimación de pose (paquete `vo`) | 25 |
 | 8 | [`cap08_captura_objetivo_rotacion`](cap08_captura_objetivo_rotacion) | Captura de objetivos en rotación (paquete `capture`) | 13 |
