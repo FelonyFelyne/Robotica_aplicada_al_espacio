@@ -1,0 +1,103 @@
+{
+ "ik": {
+  "ninguno|cercana": {
+   "exito_pct": 95.75,
+   "iter_media": 14.0325,
+   "ms": 3.087740667500043
+  },
+  "ninguno|aleatoria": {
+   "exito_pct": 29.75,
+   "iter_media": 146.575,
+   "ms": 32.105251627500024
+  },
+  "fijo|cercana": {
+   "exito_pct": 90.5,
+   "iter_media": 38.0675,
+   "ms": 8.514868867499956
+  },
+  "fijo|aleatoria": {
+   "exito_pct": 28.0,
+   "iter_media": 151.13,
+   "ms": 32.9971049049999
+  },
+  "adaptativo|cercana": {
+   "exito_pct": 99.0,
+   "iter_media": 7.1625,
+   "ms": 1.7168516325000382
+  },
+  "adaptativo|aleatoria": {
+   "exito_pct": 34.25,
+   "iter_media": 137.88,
+   "ms": 30.093971807499997
+  },
+  "analitica_ms": 0.27172057249998716
+ },
+ "singularidad": {
+  "pseudoinversa": {
+   "qdot_en_0p05deg": 600.7447646525865,
+   "err_en_0p05deg": 1.9179782361656472e-13
+  },
+  "DLS λ=0,02": {
+   "qdot_en_0p05deg": 0.4289976904403104,
+   "err_en_0p05deg": 0.13891525751308145
+  },
+  "DLS λ=0,10": {
+   "qdot_en_0p05deg": 0.38855367433257304,
+   "err_en_0p05deg": 0.1394037581368663
+  }
+ },
+ "pares_vuelo": {
+  "max_lab": [
+   12.088095357003043,
+   4.613049697313133,
+   7.308680460175357,
+   0.17592167921102697,
+   0.20391638183001876,
+   4.4909831095526375e-15
+  ],
+  "max_micro": [
+   0.23145344310047208,
+   1.4757456175767831,
+   0.16080543891700133,
+   0.0037737756760723826,
+   0.004468994950155806,
+   4.213108967839006e-15
+  ],
+  "T": 2.0
+ },
+ "agarre": [
+  {
+   "escenario": "4 apoyos mín. norma",
+   "fuerza_max": 114.3394504720179,
+   "tau_max": 21.925241649896243,
+   "contacto_ok": true,
+   "motores_ok": true,
+   "residuo": 1.8951453744478025e-13
+  },
+  {
+   "escenario": "4 apoyos mín. par",
+   "fuerza_max": 117.73650362884553,
+   "tau_max": 14.972480894583176,
+   "contacto_ok": true,
+   "motores_ok": true,
+   "residuo": 6.767582853517328e-13
+  },
+  {
+   "escenario": "3 apoyos mín. norma",
+   "fuerza_max": 165.77677207250946,
+   "tau_max": 58.154448966969284,
+   "contacto_ok": true,
+   "motores_ok": false,
+   "residuo": 3.255209589710071e-13
+  },
+  {
+   "escenario": "3 apoyos mín. par",
+   "fuerza_max": 175.1093280513081,
+   "tau_max": 26.24092237602088,
+   "contacto_ok": true,
+   "motores_ok": true,
+   "residuo": 3.927409024517836e-13
+  }
+ ],
+ "microgravedad_F_max": 0.0
+}
